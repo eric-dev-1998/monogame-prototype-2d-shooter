@@ -1,0 +1,9 @@
+Source File,Dest File,Processor Type,Content Type,Source File Size,Dest File Size,Build Seconds
+"D:/dev/Windows/VS/ArenaShooter/ArenaShooter/Content/DefaultFont.spritefont","D:/dev/Windows/VS/ArenaShooter/ArenaShooter/Content/bin/DesktopGL/DefaultFont.xnb","FontDescriptionProcessor","SpriteFontContent",491,37913,0.1317025
+"D:/dev/Windows/VS/ArenaShooter/ArenaShooter/Content/Enemy_Bullet.png","D:/dev/Windows/VS/ArenaShooter/ArenaShooter/Content/bin/DesktopGL/Enemy_Bullet.xnb","TextureProcessor","Texture2DContent",773,341,0.0079189
+"D:/dev/Windows/VS/ArenaShooter/ArenaShooter/Content/Enemy.png","D:/dev/Windows/VS/ArenaShooter/ArenaShooter/Content/bin/DesktopGL/Enemy.xnb","TextureProcessor","Texture2DContent",9785,9301,0.0026412
+"D:/dev/Windows/VS/ArenaShooter/ArenaShooter/Content/EnemyHit.wav","D:/dev/Windows/VS/ArenaShooter/ArenaShooter/Content/bin/DesktopGL/EnemyHit.xnb","SoundEffectProcessor","SoundEffectContent",21068,21129,0.6513031
+"D:/dev/Windows/VS/ArenaShooter/ArenaShooter/Content/Player_Bullet.png","D:/dev/Windows/VS/ArenaShooter/ArenaShooter/Content/bin/DesktopGL/Player_Bullet.xnb","TextureProcessor","Texture2DContent",773,341,0.0027607
+"D:/dev/Windows/VS/ArenaShooter/ArenaShooter/Content/Player.png","D:/dev/Windows/VS/ArenaShooter/ArenaShooter/Content/bin/DesktopGL/Player.xnb","TextureProcessor","Texture2DContent",9785,9301,0.0031173
+"D:/dev/Windows/VS/ArenaShooter/ArenaShooter/Content/PlayerHit.wav","D:/dev/Windows/VS/ArenaShooter/ArenaShooter/Content/bin/DesktopGL/PlayerHit.xnb","SoundEffectProcessor","SoundEffectContent",49886,49947,0.107397
+"D:/dev/Windows/VS/ArenaShooter/ArenaShooter/Content/Shoot.wav","D:/dev/Windows/VS/ArenaShooter/ArenaShooter/Content/bin/DesktopGL/Shoot.xnb","SoundEffectProcessor","SoundEffectContent",23050,23111,0.1005245

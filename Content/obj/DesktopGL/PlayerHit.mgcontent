@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PipelineBuildEvent xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <SourceFile>D:/dev/Windows/VS/ArenaShooter/ArenaShooter/Content/PlayerHit.wav</SourceFile>
+  <SourceTime>2026-03-08T13:44:38.3148913-05:00</SourceTime>
+  <DestFile>D:/dev/Windows/VS/ArenaShooter/ArenaShooter/Content/bin/DesktopGL/PlayerHit.xnb</DestFile>
+  <DestTime>2026-04-03T15:07:51.5183888-05:00</DestTime>
+  <Importer>WavImporter</Importer>
+  <ImporterTime>2025-06-02T05:31:02-05:00</ImporterTime>
+  <Processor>SoundEffectProcessor</Processor>
+  <ProcessorTime>2025-06-02T05:31:02-05:00</ProcessorTime>
+  <Parameters>
+    <Key>Quality</Key>
+    <Value>Best</Value>
+  </Parameters>
+  <Dependencies />
+  <BuildAsset />
+  <BuildOutput />
+</PipelineBuildEvent>
