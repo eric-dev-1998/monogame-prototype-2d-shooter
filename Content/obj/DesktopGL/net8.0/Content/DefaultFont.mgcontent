@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <PipelineBuildEvent xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <SourceFile>D:/dev/Windows/VS/ArenaShooter/ArenaShooter/Content/DefaultFont.spritefont</SourceFile>
-  <SourceTime>2026-04-03T13:26:08.9528168-05:00</SourceTime>
+  <SourceTime>2026-04-03T15:43:41.905071-05:00</SourceTime>
   <DestFile>D:/dev/Windows/VS/ArenaShooter/ArenaShooter/Content/bin/DesktopGL/Content/DefaultFont.xnb</DestFile>
-  <DestTime>2026-04-03T13:47:45.4339642-05:00</DestTime>
+  <DestTime>2026-06-05T12:45:52.8503355-05:00</DestTime>
   <Importer>FontDescriptionImporter</Importer>
   <ImporterTime>2025-06-02T05:31:02-05:00</ImporterTime>
   <Processor>FontDescriptionProcessor</Processor>

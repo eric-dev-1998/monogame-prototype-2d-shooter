@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ArenaShooter")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9621246feb063d363d92b738caed5b83c2e79f8e")]
 [assembly: System.Reflection.AssemblyProductAttribute("ArenaShooter")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ArenaShooter")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
